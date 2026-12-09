@@ -56,6 +56,3 @@ For monthly interest rate `r`, principal `P` and number of monthly instalments `
 `EMI = P × r × (1 + r)^n / ((1 + r)^n − 1)`
 
 If the interest rate is zero, `EMI = P / n`.
-
-## Note
-The calculator provides an estimate only. Actual loan terms may differ by lender.
