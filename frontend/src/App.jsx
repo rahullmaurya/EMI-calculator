@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 
-const API_URL = "http://127.0.0.1:8000/api/calculate-emi";
+const API_URL = "https://emi-calculator-o6bn.onrender.com/";
 const money = (value) => new Intl.NumberFormat("en-IN", {
   style: "currency", currency: "INR", maximumFractionDigits: 2
 }).format(value);
